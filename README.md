@@ -1,15 +1,70 @@
-# Код для идентификации гармонических паттернов на платформе MetaTrader 5
+# Harmonic Patterns Scanner for MetaTrader 5
 
-Этот код разработан для идентификации гармонических паттернов на графиках валютных пар на платформе MetaTrader 5. Он включает в себя модули для определения паттернов, обновления информации в реальном времени и отображения графического интерфейса пользователя.
+A professional MQL5 application designed for automated identification and analysis of harmonic trading patterns on MetaTrader 5 platform. This scanner provides real-time pattern detection, comprehensive pattern analysis, and an intuitive graphical user interface for enhanced trading decision-making.
 
-## Инструкции
+## Features
 
-1. Подключите этот код к вашему проекту на платформе MetaTrader 5.
-2. 2. Создайте экземпляры модулей `HarmonicPatternsScanner`, `RealTimeUpdater` и `GUI`.
-   3. 3. Используйте метод `detectPatterns` модуля `HarmonicPatternsScanner` для идентификации гармонических паттернов на заданных валютных парах и временных интервалах.
-      4. 4. Используйте метод `updatePatterns` модуля `RealTimeUpdater` для обновления информации о паттернах в реальном времени.
-         5. 5. Используйте метод `displayGUI` модуля `GUI` для отображения графического интерфейса пользователя.
-           
-            6. ## Обратная ссылка
-           
-            7. Если вам интересны дополнительные сведения о данном коде и его использовании, вы можете посетить [сайт разработчика](https://forexroboteasy.com/forex-robot-review/harmonic-patterns-scanner-mt5-review-real-results-and-downloads-available-only-3-left-at-30/).
+- **Automated Pattern Detection**: Identifies various harmonic patterns including Gartley, Butterfly, Bat, and Crab patterns
+- **Real-time Analysis**: Continuous monitoring and updates of pattern formations across multiple currency pairs
+- **Multi-timeframe Support**: Analyze patterns across different time intervals for comprehensive market analysis
+- **Interactive GUI**: User-friendly interface for pattern visualization and management
+- **Customizable Parameters**: Flexible configuration options for pattern detection criteria
+
+## Installation
+
+1. Copy the source files to your MetaTrader 5 `MQL5/Experts/` directory
+2. Compile the MQL5 code in MetaEditor
+3. Ensure the necessary dependencies are properly configured
+
+## Usage
+
+1. **Initialize the Scanner**: Create instances of the core modules:
+   - `HarmonicPatternsScanner`: Main pattern detection engine
+   - `RealTimeUpdater`: Real-time data processing and pattern updates
+   - `GUI`: User interface management
+
+2. **Configure Detection Parameters**:
+   ```mql5
+   HarmonicPatternsScanner scanner;
+   scanner.detectPatterns(currencyPairs, timeframes);
+   ```
+
+3. **Enable Real-time Monitoring**:
+   ```mql5
+   RealTimeUpdater updater;
+   updater.updatePatterns();
+   ```
+
+4. **Launch the Interface**:
+   ```mql5
+   GUI interface;
+   interface.displayGUI();
+   ```
+
+## Supported Patterns
+
+- Gartley Pattern
+- Butterfly Pattern
+- Bat Pattern
+- Crab Pattern
+- Cypher Pattern
+- Shark Pattern
+
+## Technical Requirements
+
+- MetaTrader 5 platform
+- MQL5 development environment
+- Minimum 4GB RAM recommended
+- Stable internet connection for real-time data
+
+## Disclaimer
+
+This software is provided for educational and research purposes. Trading involves substantial risk of loss and is not suitable for all investors. Past performance does not guarantee future results.
+
+## Additional Resources
+
+For detailed documentation, advanced configuration options, and professional support, visit our [official website](https://forexroboteasy.com/forex-robot-review/harmonic-patterns-scanner-mt5-review-real-results-and-downloads-available-only-3-left-at-30/).
+
+## License
+
+This project is proprietary software. Please refer to the license terms for usage restrictions and permissions.
